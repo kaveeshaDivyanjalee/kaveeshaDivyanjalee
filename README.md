@@ -37,7 +37,8 @@ class Kaveesha:
     role       = "AI Engineer"
     experience = "AI Engineer Intern @ SLT Digital Lab"
     education  = "BSc (Hons) IT - Data Science, SLIIT"
-    builds     = ["AI Agents & Workflow Automation",
+    builds     = ["AI Agents (LangGraph + MCP)",
+                  "Workflow Automation",
                   "RAG Pipelines",
                   "LLM Apps",
                   "ML systems"]
@@ -76,6 +77,39 @@ Worked on the **Blitz.ai, an AI-powered BackOffice Support Automation System**, 
 ---
 
 ## 🚀 Featured AI Projects
+
+### 📝 Job Application Agent — Honest, Fact-Checked Cover Letters
+<p>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-Custom%20Servers-6A1B9A?style=flat-square" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Langfuse-Tracing-0A0A0A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Azure-App%20Service-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+</p>
+
+An **AI agent** that helps people apply for jobs **honestly**. Paste a job advert and choose a CV — the agent gives a **skill match score**, finds **free courses** for missing skills, writes a **cover letter**, and **fact-checks every claim against the CV**. Nothing is saved until a human approves it.
+
+- 🧠 **LangGraph** agent (11 nodes, conditional routing) with a **human-in-the-loop** review step — approve, revise with feedback, or reject
+- 🔌 **Two custom MCP servers** (Model Context Protocol) — CV reading, skill matching, file saving and free web search
+- ✅ **Grounding check** — a second LLM call flags claims the CV does not support, marked right in the letter
+- 🛡️ **Reliability** — Pydantic structured outputs, retries with back-off, timeouts and fallback links
+- ⚡ **FastAPI** backend streaming live steps (Server-Sent Events), **PDF downloads** and a private **admin dashboard**
+- 🖥️ **Next.js + React + TypeScript + Tailwind** frontend with a word-by-word diff between drafts
+- 🔍 **Langfuse** tracing and **19 offline pytest tests**; models: **Gemini** (cloud) and **Qwen 2.5 via Ollama** (local)
+- ☁️ Deployed: backend on **Microsoft Azure App Service**, website on **Vercel**, CI/CD with **GitHub Actions**
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kaveeshaDivyanjalee/job-application-agent/main/docs/screenshots/3-review-fact-check.png" width="750" alt="Job Application Agent review screen with flagged claims" />
+</p>
+
+👉 [**View Repository**](https://github.com/kaveeshaDivyanjalee/job-application-agent) &nbsp;|&nbsp;
+🌐 [**Live Application**](https://job-application-agent-delta.vercel.app)
+
+---
 
 ### 🔍 RAG-Based GitHub Repository Error Analyzer
 <p>
@@ -195,12 +229,18 @@ A **multi-agent** platform to track income and expenses, visualize spending and 
 <summary><b>🧠 AI Engineering — Agents, LLMs & RAG</b></summary>
 <br>
 <p>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" />
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/MCP-Model%20Context%20Protocol-6A1B9A?style=for-the-badge" />
   <img src="https://img.shields.io/badge/n8n%20AI%20Agents-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
   <img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
   <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
   <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge" />
   <img src="https://img.shields.io/badge/LLaMA-0467DF?style=for-the-badge&logo=meta&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Langfuse-0A0A0A?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
   <img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/RAG-Pipelines-6A1B9A?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Multi--Agent-Systems-8A2BE2?style=for-the-badge" />
@@ -233,10 +273,16 @@ A **multi-agent** platform to track income and expenses, visualize spending and 
 <summary><b>🌐 Web Apps & Deployment</b></summary>
 <br>
 <p>
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </p>
 </details>
 
@@ -244,6 +290,7 @@ A **multi-agent** platform to track income and expenses, visualize spending and 
 <summary><b>🗄️ Databases, BI & Tools</b></summary>
 <br>
 <p>
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
@@ -283,12 +330,12 @@ A **multi-agent** platform to track income and expenses, visualize spending and 
 ## 🎯 Currently Exploring
 
 ```yaml
-🤖 Agentic AI        : AI agents, multi-agent systems, workflow automation using n8n
+🤖 Agentic AI        : AI agents (LangGraph, MCP), multi-agent systems, workflow automation using n8n
 🧠 LLMs & RAG        : RAG pipelines, Advanced RAG, embeddings, LLM applications, LLM evaluation, fine-tuning
 📊 Machine Learning  : Model development, feature engineering, model evaluation
 ⚙️ AI Engineering    : FastAPI, REST APIs, AI application development
 ⚙️ LLMOps / MLOps    : Docker, FastAPI, CI/CD for AI apps
-☁️ Cloud             : Deploying AI apps on the cloud
+☁️ Cloud             : Deploying AI apps on the cloud (Azure App Service, Vercel)
 🧠 Deep Learning     : Neural Networks, Deep Learning Fundamentals
 📊 Data Science      : Data analysis, statistical analysis, data preprocessing, data visualization
 🔄 Data Engineering  : ETL pipelines, data integration, data processing, data warehousing
