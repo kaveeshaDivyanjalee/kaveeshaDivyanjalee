@@ -78,7 +78,7 @@ Worked on the **Blitz.ai, an AI-powered BackOffice Support Automation System**, 
 
 ## 🚀 Featured AI Projects
 
-### 📝 Job Application Agent — Honest, Fact-Checked Cover Letters
+### 📝 Job Application Assistant Agent — Honest, Fact-Checked Cover Letters
 <p>
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" />
   <img src="https://img.shields.io/badge/MCP-Custom%20Servers-6A1B9A?style=flat-square" />
