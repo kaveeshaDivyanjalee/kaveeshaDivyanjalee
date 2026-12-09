@@ -241,8 +241,7 @@ A **multi-agent** platform to track income and expenses, visualize spending and 
   <img src="https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white" />
   <img src="https://img.shields.io/badge/Langfuse-0A0A0A?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude%20API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/RAG-Pipelines-6A1B9A?style=for-the-badge" />
+   <img src="https://img.shields.io/badge/RAG-Pipelines-6A1B9A?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Multi--Agent-Systems-8A2BE2?style=for-the-badge" />
 </p>
 </details>
