@@ -11,6 +11,8 @@
   <a href="https://www.linkedin.com/in/kaveesha-divyanjalee-2bb7a2313/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:kaveeshadivyanjaleej4@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/kaveeshaDivyanjalee"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="https://kaveesha-portfolio-live.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-6D5DFC?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://kaveesha-portfolio-live.vercel.app/Kaveesha-Divyanjalee-CV.pdf"><img src="https://img.shields.io/badge/Download%20CV-2C5364?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=kaveeshaDivyanjalee&style=for-the-badge&color=2c5364&label=PROFILE+VIEWS" />
 </p>
 
@@ -42,7 +44,7 @@ class Kaveesha:
                   "RAG Pipelines",
                   "LLM Apps",
                   "ML systems"]
-    learning   = ["LLMOps", "MLOps", "Deep Learning"]
+    learning   = ["MLOps", "Kubernetes", "Deep Learning"]
     motto      = "Build AI that works in the real world."
 ```
 
@@ -64,19 +66,22 @@ class Kaveesha:
   <img src="https://img.shields.io/badge/REST%20APIs-009688?style=flat-square" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux%20VM-FCC624?style=flat-square&logo=linux&logoColor=black" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 </p>
 
 Worked on the **Blitz.ai, an AI-powered BackOffice Support Automation System**, using AI agents to automate telecom back-office operations.
 
 - 🤖 Designed and built **AI agent workflows with n8n** to automate back-office tasks
-- 🔌 Contributed to a multi-agent application involving React, FastAPI,n8n and integrations with internal services through REST APIs.
-- 🚀 Supported **deployment to a production VM** (SSH, Linux)
+- 🔌 Contributed to a multi-agent application involving React, FastAPI, n8n and integrations with internal services through REST APIs.
+- 🖥️ Built the **React frontend** and connected it to the FastAPI backend and AI agents
+- 🚀 **Deployed to a production Linux VM** using **Docker** containers over SSH
 - 🔐 Worked with Microsoft Entra ID and MSAL to support **Microsoft authentication** in the application.
 - 🤝 Worked with engineers in an industry team.
 
 ---
 
-## 🚀 Featured AI Projects
+## 🚀 Featured Projects
 
 ### 📝 Job Application Assistant Agent — Honest, Fact-Checked Cover Letters
 <p>
@@ -111,6 +116,31 @@ An **AI agent** that helps people apply for jobs **honestly**. Paste a job adver
 
 ---
 
+### 🎙️ MediVoice — Trilingual AI Voice Receptionist (English · සිංහල · தமிழ்)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gemini-Function%20Calling-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
+  <img src="https://img.shields.io/badge/Ollama-Qwen3%204B-000000?style=flat-square&logo=ollama&logoColor=white" />
+  <img src="https://img.shields.io/badge/Whisper-CTranslate2%20int8-412991?style=flat-square" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Agent%20Tests-13%2F13-success?style=flat-square" />
+</p>
+
+A **voice AI agent** that books doctor channelling appointments in **English, Sinhala and Tamil**. A patient holds a button and speaks; the agent finds the right doctor, checks their sessions and books a slot with a **queue number**, answering back **by voice in the patient's own language**.
+
+- 🧠 **Gemini 3.5 Flash-Lite with function calling** decides what to do; Python tools read and write the bookings database — with automatic **offline fallback to a local Qwen3 4B on Ollama**
+- 🗣️ Fine-tuned **Sinhala and Tamil Whisper** models converted to **int8 CTranslate2**, running **4–14× faster** on a laptop CPU
+- 🔊 Voices: **Kokoro-82M** (English), **Piper** (Sinhala), **Meta MMS-TTS** (Tamil)
+- 🛡️ **Reliability and safety** — business rules in code, two-step booking confirmation, a mixed-script reply guard, no medical advice, emergencies directed to **1990**
+- 🖥️ **FastAPI + SQLite** web app with a lip-syncing receptionist avatar and a live **staff dashboard** (session queues, cancellations, CSV export)
+- ✅ **13/13** on a three-language agent evaluation, **~1.8 s** per AI reply
+
+👉 [**View Repository**](https://github.com/kaveeshaDivyanjalee/MediVoice)
+
+---
+
 ### 🔍 RAG-Based GitHub Repository Error Analyzer
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
@@ -129,6 +159,7 @@ An AI-powered code review tool. Paste any GitHub URL — it finds **bugs, securi
 - ⚡ **LLaMA 3.3 70B via Groq** detects bugs, missing imports, security issues and best-practice violations
 - 🔧 **GitPython** clones and reads repositories automatically
 - 📝 Returns a detailed report with **fix suggestions**
+- 🔁 Rebuilt as a low-code **n8n AI agent** (n8n Cloud and self-hosted) that fetches files through the **GitHub REST API** and stores chunks in a **Qdrant** vector database
 
 👉 [**View Repository**](https://github.com/kaveeshaDivyanjalee/rag-github-analyzer) &nbsp;|&nbsp;
 🌐 [**Live Application**](https://rag-app-analyzer-app.streamlit.app/)
@@ -176,6 +207,68 @@ A machine learning system that **detects suspicious transactions in real time** 
 
 👉 [**View Repository**](https://github.com/kaveeshaDivyanjalee/SecureBank-AI-ML-powered-Credit-Card-Fraud-Detection-System) &nbsp;|&nbsp;
 🌐 [**Live Application**](https://y3s1-credit-card-fraud-detection-4e9nd3bjgpdx5ggezynnbm.streamlit.app/Make_Transaction)
+
+---
+
+### 🛒 Smart Recommender — Product Recommendation System
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/Surprise-SVD-F7931E?style=flat-square" />
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=flat-square&logo=gradio&logoColor=white" />
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" />
+</p>
+
+Recommends **electronics products** to each user from **Amazon review data**, and learns from their likes and dislikes.
+
+- 📊 **Exploratory data analysis** on Amazon Electronics ratings
+- 🧮 **Collaborative filtering** with an **SVD matrix-factorisation** model, evaluated with **RMSE**, plus a **hybrid model** using product metadata
+- 🖥️ **Gradio app** with user login, top-N recommendations with product images and **like / dislike feedback** saved to SQLite
+- 📈 Analytics view with **Plotly** charts of user feedback and system activity
+
+👉 [**View Repository**](https://github.com/kaveeshaDivyanjalee/Smart-Recommender)
+
+---
+
+### 🏬 TheLook Ecommerce — Data Warehousing & Business Intelligence
+<p>
+  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/SSIS-ETL-5C2D91?style=flat-square" />
+  <img src="https://img.shields.io/badge/SSAS-OLAP%20Cube-5C2D91?style=flat-square" />
+  <img src="https://img.shields.io/badge/Excel-OLAP-217346?style=flat-square&logo=microsoftexcel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Rows%20Loaded-4.6M%2B-success?style=flat-square" />
+</p>
+
+An **end-to-end BI solution**: raw multi-source e-commerce data goes through **SSIS ETL** into a **star-schema data warehouse**, is modelled in an **SSAS cube**, explored with **Excel OLAP** and reported in **Power BI**.
+
+- 🔄 Three source types (**CSV, SQL Server OLTP, Excel**) loaded through a staging layer with **8 SSIS packages**
+- ⭐ **Star schema** with 5 dimensions and 2 fact tables, **SCD Type 2** customer history and an accumulating fact table
+- 🧹 Fixed real data issues: duplicate fact rows, Unicode mismatches and a SQL Server 2025 deployment error
+- 📊 SSAS cube with calendar, product and geography hierarchies; OLAP roll-up, drill-down, slice, dice and pivot in Excel; **4 Power BI reports** published to Power BI Service
+
+👉 [**View Repository**](https://github.com/kaveeshaDivyanjalee/DWBI_Assignment)
+
+---
+
+### 🏫 Smart Campus Operations Hub — Booking Management (my module)
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/JWT%20%2B%20OAuth2-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+</p>
+
+A group **full-stack platform** that digitalises day-to-day university operations. I built the **Booking Management** module from scratch, end to end.
+
+- ⏱️ **Real-time conflict detection** checks a time slot while the student types, before submission
+- 🔐 **Secure QR check-in** — approved bookings get a QR code, and check-in needs a **staff PIN**
+- 📈 Admin **analytics dashboard** (usage, peak hours, facility utilisation), PDF vouchers and reports, ICS calendar export
+- ✅ Secured with **JWT and Google OAuth2**; verified with unit, integration and Postman testing
+
+👉 [**View Repository**](https://github.com/kaveeshaDivyanjalee/it3030-paf-2026-smart-campus-group)
 
 ---
 
@@ -243,6 +336,8 @@ A **multi-agent** platform to track income and expenses, visualize spending and 
   <img src="https://img.shields.io/badge/Pydantic-E92063?style=for-the-badge&logo=pydantic&logoColor=white" />
    <img src="https://img.shields.io/badge/RAG-Pipelines-6A1B9A?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Multi--Agent-Systems-8A2BE2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Whisper-Speech%20AI-412991?style=for-the-badge" />
 </p>
 </details>
 
@@ -262,6 +357,7 @@ A **multi-agent** platform to track income and expenses, visualize spending and 
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
   <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" />
   <img src="https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=rstudioide&logoColor=white" />
@@ -280,7 +376,9 @@ A **multi-agent** platform to track income and expenses, visualize spending and 
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white" />
   <img src="https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
 </p>
 </details>
@@ -293,6 +391,7 @@ A **multi-agent** platform to track income and expenses, visualize spending and 
   <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/SSIS%20%2F%20SSAS-5C2D91?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
   <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
@@ -333,7 +432,7 @@ A **multi-agent** platform to track income and expenses, visualize spending and 
 🧠 LLMs & RAG        : RAG pipelines, Advanced RAG, embeddings, LLM applications, LLM evaluation, fine-tuning
 📊 Machine Learning  : Model development, feature engineering, model evaluation
 ⚙️ AI Engineering    : FastAPI, REST APIs, AI application development
-⚙️ LLMOps / MLOps    : Docker, FastAPI, CI/CD for AI apps
+⚙️ LLMOps / MLOps    : Kubernetes, MLflow, CI/CD for AI apps
 ☁️ Cloud             : Deploying AI apps on the cloud (Azure App Service, Vercel)
 🧠 Deep Learning     : Neural Networks, Deep Learning Fundamentals
 📊 Data Science      : Data analysis, statistical analysis, data preprocessing, data visualization
